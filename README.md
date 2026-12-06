@@ -4,6 +4,11 @@ Nihongo Story Reader is a standalone, no-build browser app for creating Japanese
 
 **[Use it online](https://slmjr.github.io/Nihongo-Story-Reader/)** · **[Download the single HTML file](https://github.com/slmjr/Nihongo-Story-Reader/releases/latest/download/index.html)**
 
+![Nihongo Story Reader showing the sample N3 story with furigana](docs/screenshot.png)
+
+*Screenshot of the running app with sample content.*
+
+
 ## Features
 
 - Choose JLPT levels N5 through N1.
@@ -54,6 +59,10 @@ Release preparation included JavaScript syntax checks and end-to-end browser tes
 ## Optional support
 
 Every feature remains free. If the app is useful, optional support is available through [Ko-fi](https://ko-fi.com/smjp53096) or the donation controls included in the app. Cryptocurrency transfers cannot be reversed; verify the network and full address before sending.
+
+## How it was built
+
+Built by one developer in Japan, working with AI coding assistants (OpenAI Codex and Grok Bot agents). The ideas, scope and review are mine; the assistants wrote most of the code. It is plain HTML, CSS and JavaScript in the browser, with no backend, no account and no analytics, so everything stays on your device unless you choose an AI provider and add your own key.
 
 ## License
 
